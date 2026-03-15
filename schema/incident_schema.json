@@ -1,0 +1,52 @@
+{
+  "type": "object",
+  "required": ["incident_type", "date", "location"],
+  "properties": {
+    "incident_type": {
+      "type": "string",
+      "description": "Type of incident (e.g., structure fire, wildfire, medical)"
+    },
+    "date": {
+      "type": "string",
+      "description": "Date of incident (MM/DD/YYYY)"
+    },
+    "time": {
+      "type": "string",
+      "description": "Time of incident (HH:MM)"
+    },
+    "location": {
+      "type": "string",
+      "description": "Full address or location description"
+    },
+    "reporting_officer": {
+      "type": "string",
+      "description": "Name of the reporting officer"
+    },
+    "assisting_officers": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Names of assisting officers"
+    },
+    "num_victims": {
+      "type": "string",
+      "description": "Number of victims"
+    },
+    "victim_names": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Names of victims"
+    },
+    "injuries_description": {
+      "type": "string",
+      "description": "Description of injuries sustained"
+    },
+    "property_damage": {
+      "type": "string",
+      "description": "Description of property damage"
+    },
+    "narrative": {
+      "type": "string",
+      "description": "Brief summary of the incident"
+    }
+  }
+}
