@@ -2,6 +2,8 @@
 
 Proof of concept demonstrating improved extraction, validation, and PDF filling for the [FireForm](https://github.com/juanalvv/FireForm) project , built as part of my GSoC 2026 proposal.
 
+[Demo Video](https://drive.google.com/file/d/1rW6yHKacD_yZdJU0L_nQKmAR2kLwP_Lc/view?usp=sharing)
+
 ## What This Demonstrates
 
 This POC addresses three critical gaps in the current FireForm codebase:
