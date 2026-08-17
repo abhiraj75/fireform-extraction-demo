@@ -1,6 +1,6 @@
 # FireForm Extraction Demo
 
-Proof of concept demonstrating improved extraction, validation, and PDF filling for the [FireForm](https://github.com/juanalvv/FireForm) project , built as part of my GSoC 2026 proposal.
+Proof of concept demonstrating improved extraction, validation, and PDF filling for the [FireForm](https://github.com/juanalvv/FireForm) project.
 
 [Demo Video](https://drive.google.com/file/d/1rW6yHKacD_yZdJU0L_nQKmAR2kLwP_Lc/view?usp=sharing)
 
@@ -80,7 +80,7 @@ python3 main.py samples/sample_narrative.txt path/to/template.pdf
 
 ## Context
 
-Built as a proof of concept for my GSoC 2026 proposal targeting the FireForm project under United Nations OICT. FireForm is an open-source "report once, file everywhere" system that helps first responders eliminate redundant paperwork.
+Built as a proof of concept for the FireForm project under United Nations OICT. FireForm is an open-source "report once, file everywhere" system that helps first responders eliminate redundant paperwork.
 
 ## License
 
